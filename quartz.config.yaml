@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: OGR
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
@@ -36,9 +36,9 @@ configuration:
         gray: "#7f7f7f"
         darkgray: "#d4d4d4"
         dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
+        secondary: "#f55c5c"
+        tertiary: "#d4795d"
+        highlight: rgba(245, 92, 92, 0.15)
         textHighlight: "#b3aa0288"
   links:
     markdownLinkResolution: shortest
